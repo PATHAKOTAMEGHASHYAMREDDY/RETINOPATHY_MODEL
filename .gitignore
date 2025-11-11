@@ -1,0 +1,9 @@
+# Ignore directories
+diabetic_retinopathy_dataset/
+logs/
+static/
+templates/
+
+# Ignore specific files
+
+diabetic-retino-model.h5
